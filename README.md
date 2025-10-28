@@ -23,12 +23,12 @@ The main goal of the app was to **centralize immigration data**, streamline **mu
 
 ## 💻 My Role & Contributions
 
-I worked as the **Lead Angular Developer and Frontend Architect**, responsible for designing the app’s **core structure, form engine, and state management logic**.
+I worked as the **Senior Angular Engineer and Frontend Architect**, responsible for designing the app’s **structure, form engine, and state management logic**.
 From the project’s inception, I implemented a **shared, dynamic, and performant Angular architecture** that could handle 30+ countries without code duplication.
 
 Key contributions:
 
-* Built the **entire Angular architecture** (lazy modules, feature separation, state design, and service structure).
+* Built the **entire Angular architecture** along with other devs (lazy modules, feature separation, state design, and service structure).
 * Created the **Dynamic Form Rendering System** that loads visa or immigration forms per country using configuration-based imports.
 * Implemented **NgRx** to manage all country data in **one shared global state**, improving maintainability and performance.
 * Optimized **bundle size and load times** by lazy-loading country forms and dynamically importing logic at runtime.
@@ -52,7 +52,7 @@ Key contributions:
 ### 🌐 Dynamic Service Layer
 
 Early in development, we had **multiple API endpoints per country**, which made scaling and maintenance inefficient.
-I redesigned this by implementing a **single shared Angular service** that handled all form requests dynamically:
+I redesigned this by implementing a **single shared Angular service** that handled all form requests for the country specific stuff dynamically:
 
 ```typescript
 // immigration.service.ts
@@ -162,16 +162,3 @@ The **dynamic form architecture** saved development time, improved scalability, 
 With the introduction of lazy-loaded forms and shared NgRx state, the app maintained exceptional **performance and stability**, even as more countries were added.
 
 ---
-
-## 👤 Author
-
-**Ismar Begić**
-Lead Angular Developer & Software Architect
-🧩 Angular | NgRx | Node.js (Express) | AWS | .NET | GCP
-📍 Bosnia & Herzegovina
-🔗 [LinkedIn](#) • [Upwork](#) • [Portfolio](#)
-
----
-
-✅ **GitHub one-sentence description:**
-A dynamic immigration and global mobility platform built with **Angular, NgRx, Express.js, and AWS**, handling 30+ country-specific workflows through a unified state, shared API, and real-time visa transfer system.
